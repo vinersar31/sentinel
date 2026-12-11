@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:48:20.860Z",
+  "generatedAt": "2026-12-11T14:02:55.063Z",
   "sites": [
     {
       "id": "portfolio",
@@ -8,8 +8,8 @@
       "description": "Personal developer portfolio",
       "up": true,
       "statusCode": 200,
-      "responseTimeMs": 342,
-      "checkedAt": "2026-12-10T23:48:20.860Z"
+      "responseTimeMs": 173,
+      "checkedAt": "2026-12-11T14:02:55.063Z"
     },
     {
       "id": "loan-tracker",
@@ -18,8 +18,8 @@
       "description": "Loan tracking web app",
       "up": true,
       "statusCode": 200,
-      "responseTimeMs": 92,
-      "checkedAt": "2026-12-10T23:48:20.860Z"
+      "responseTimeMs": 105,
+      "checkedAt": "2026-12-11T14:02:55.063Z"
     },
     {
       "id": "personal-ops",
@@ -28,8 +28,8 @@
       "description": "Personal operations dashboard",
       "up": true,
       "statusCode": 200,
-      "responseTimeMs": 95,
-      "checkedAt": "2026-12-10T23:48:20.860Z"
+      "responseTimeMs": 135,
+      "checkedAt": "2026-12-11T14:02:55.063Z"
     },
     {
       "id": "sentinel",
@@ -38,8 +38,8 @@
       "description": "Sentinel status dashboard",
       "up": true,
       "statusCode": 200,
-      "responseTimeMs": 103,
-      "checkedAt": "2026-12-10T23:48:20.860Z"
+      "responseTimeMs": 121,
+      "checkedAt": "2026-12-11T14:02:55.063Z"
     }
   ]
 }
